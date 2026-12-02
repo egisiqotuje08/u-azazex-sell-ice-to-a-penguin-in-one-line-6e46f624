@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/mamulokan/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/mamulokan/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-One line, 149 characters: ice sold to a penguin as a slimming mirror — **"Buy my $40 curved mirror-ice, Carl—trims 8 lbs off a penguin's belly." Marta peeked—"I have a waist!"—and paid $80: "Got one that adds 10 for Barb?"** Entry for make.fun's "Sell Ice to a Penguin in One Line" bounty.
+One line, 134 characters: ice sold to a penguin as soundproofing — **"Buy 4-inch soundproof ice for 20 pebbles, Hal—mutes 80% of Gus." Gus honked "I HEARD THAT!" Hal threw 40: "Make it 100%—wall him in."** Entry for make.fun's "Sell Ice to a Penguin in One Line" bounty.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One line, 149 characters: ice sold to a penguin as a slimming mirror — **"Buy 
 node main.ts
 ```
 
-It writes the line to `/output/entry.txt` (149 characters, one line, no newline). The pitch gives the penguin a vanity reason to buy, lands the laugh on Marta's reaction, and twists into a double purchase to fatten her rival — no snow, cold or fish jokes.
+It writes the line to `/output/entry.txt` (134 characters, one line, no newline). The pitch gives the penguin a real reason to buy — a honking neighbor — lands the laugh when Gus honks the pitch back, and closes with Hal paying double to wall him in — no snow, cold or fish jokes.
 
 ---
 
