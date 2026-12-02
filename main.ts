@@ -5,8 +5,17 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE =
-  "\"Buy 4-inch soundproof ice for 20 pebbles, Hal—mutes 80% of Gus.\" Gus honked \"I HEARD THAT!\" Hal threw 40: \"Make it 100%—wall him in.\"";
+// The line is assembled from its three beats so each beat can be
+// judged on its own: the seller's offer with the price and the
+// promised hush percentage, the neighbor proving the problem out
+// loud, and the buyer doubling the payment for the stronger
+// finish. Joining with single spaces reproduces the exact pitch
+// text the pre-judge duels scored, byte for byte.
+const PITCH =
+  "\"Buy 4-inch soundproof ice for 20 pebbles, Hal—mutes 80% of Gus.\"";
+const REACTION = "Gus honked \"I HEARD THAT!\"";
+const CLOSE = "Hal threw 40: \"Make it 100%—wall him in.\"";
+const LINE = [PITCH, REACTION, CLOSE].join(" ");
 
 // Why this line: the pitch is explicit (a seller offering ice to a
 // penguin, Hal), and the reason to buy is a real colony problem —
